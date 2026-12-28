@@ -20,6 +20,10 @@ That plays one job with a clumsy stand-in agent. It needs no API key.
 
 Without uv, use `pip install playtown` with Python 3.11 or newer. If pip stops with `externally-managed-environment`, as it does on many Macs and on Ubuntu, make an environment first: `python3 -m venv .venv`, and then `source .venv/bin/activate`.
 
+<video src="https://github.com/user-attachments/assets/8d3c219b-bf7b-440b-96a1-ba96f7055b7e" controls width="720">
+  <a href="https://github.com/user-attachments/assets/8d3c219b-bf7b-440b-96a1-ba96f7055b7e"><img src="https://raw.githubusercontent.com/tokenlesss/playtown/main/docs/video.png" alt="Watch the video, 48 seconds: an agent makes its mistakes in pretend apps, and a report explains them." width="720"></a>
+</video>
+
 ## No agent yet? Send a model
 
 `playtown play` gives an AI model the job and the tools, and shows you the report. You don't have to write any code. With [Ollama](https://ollama.com) it's free and runs on your own computer:
